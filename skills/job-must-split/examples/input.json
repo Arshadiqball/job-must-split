@@ -1,0 +1,10 @@
+{
+  "posting": "Required: SQL. Preferred: Tableau. Required: Excel.",
+  "required": [
+    "SQL",
+    "Excel"
+  ],
+  "preferred": [
+    "Tableau"
+  ]
+}
